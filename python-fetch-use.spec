@@ -1,10 +1,10 @@
 Name:		python-fetch-use
 Version:	0.4.0
-Release:	1
+Release:	2
 Summary:	Python client for the Browser Use fetch service
 License:	MIT
 Group:		Development/Python
-URL:		https://github.com/browser-use/fetch-use
+URL:		https://pypi.org/project/fetch-use/
 Source0:	https://files.pythonhosted.org/packages/source/f/fetch-use/fetch_use-%{version}.tar.gz#/%{name}-%{version}.tar.gz
 BuildSystem:	python
 BuildArch:	noarch
